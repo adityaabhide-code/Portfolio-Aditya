@@ -1,128 +1,1271 @@
 <!DOCTYPE html>
- <html lang="en">
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aditya Bhide — Senior Technical Writer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f9fafb;
+      --surface: #ffffff;
+      --surface-subtle: #f3f4f6;
+      --ink: #0f172a;
+      --ink-secondary: #334155;
+      --ink-muted: #64748b;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --navy: #0f2942;
+      --navy-hover: #1a3d5e;
+      --accent: #0f766e;
+      --accent-bg: #f0fdfa;
+      --accent-border: #99f6e4;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.06);
+      --shadow-lg: 0 24px 48px rgba(15, 23, 42, 0.18);
+    }
 
- <head>
- 	<meta charset="UTF-8">
- 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
- 	<title>Your Name | Technical Writer Portfolio</title>
+    html {
+      scroll-behavior: smooth;
+    }
 
- 	<!-- Connect External CSS File -->
- 	<link rel="stylesheet" href="css/style.css">
- </head>
+    body {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink-secondary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
 
- <body>
+    h1, h2, h3, h4, .brand-name {
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
 
- 	<!-- Header -->
- 	<header>
-     	<h1>Your Name</h1>
-     	<p>Technical Writer | Product & API Documentation</p>
- 	</header>
+    code, .mono {
+      font-family: "JetBrains Mono", Consolas, Menlo, monospace;
+    }
 
- 	<!-- Navigation Menu -->
- 	<nav>
-     	<a href="#about">About</a>
-     	<a href="#work">Portfolio</a>
-     	<a href="#skills">Skills</a>
-     	<a href="#contact">Contact</a>
- 	</nav>
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
 
- 	<!-- Main Content -->
- 	<main>
+    /* Sticky Top Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
 
-     	<!-- About Section -->
-     	<section id="about">
-         	<h2>About Me</h2>
-         	<p>
-             	Hello! I am a Technical Writer passionate about
-             	creating clear, concise and user-friendly
-             	technical documentation.
-         	</p>
-         	<p>
-             	I specialize in product documentation,
-             	user guides, API documentation and
-             	knowledge management.
-         	</p>
-     	</section>
+    .nav-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 68px;
+    }
 
-     	<!-- Portfolio Section -->
-     	<section id="work">
-         	<h2>Selected Work</h2>
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
 
-         	<div class="project">
-             	<h3>Getting Started Guide</h3>
-             	<p>
-                 	A step-by-step guide that helps
-                 	new users get started with a product.
-             	</p>
-             	<a href="#">View Sample</a>
-         	</div>
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--navy);
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.88rem;
+      letter-spacing: 0.02em;
+    }
 
-         	<div class="project">
-             	<h3>API Documentation</h3>
-             	<p>
-                 	An example of API reference
-                 	documentation for developers.
-             	</p>
-             	<a href="#">View Sample</a>
-         	</div>
+    .brand-name {
+      font-weight: 700;
+      font-size: 1.02rem;
+      color: var(--ink);
+    }
 
-         	<div class="project">
-             	<h3>User Guide</h3>
-             	<p>
-                 	A user guide explaining product
-                 	features and workflows.
-             	</p>
-             	<a href="#">View Sample</a>
-         	</div>
-     	</section>
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
 
-     	<!-- Skills Section -->
-     	<section id="skills">
-         	<h2>Skills & Tools</h2>
-         	<p>
-             	Technical Writing |
-             	API Documentation |
-             	Markdown |
-             	GitHub |
-             	MadCap Flare |
-             	DITA |
-             	Docs-as-Code
-         	</p>
-     	</section>
+    nav a {
+      text-decoration: none;
+      color: var(--ink-secondary);
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: color 0.15s ease;
+    }
 
-     	<!-- Contact Section -->
-     	<section id="contact">
-         	<h2>Contact Me</h2>
-         	<p>
-             	Interested in connecting or discussing
-             	documentation projects?
-         	</p>
-         	<p>
-             	Email:
-             	<a href="mailto:you@example.com">
-                 	you@example.com
-             	</a>
-         	</p>
-         	<p>
-             	LinkedIn:
-             	<a href="https://www.linkedin.com/"
-                    target="_blank"
-                	rel="noopener noreferrer">
-                 	Visit My LinkedIn Profile
-             	</a>
-         	</p>
-     	</section>
+    nav a:hover {
+      color: var(--navy);
+    }
 
- 	</main>
+    .nav-cta {
+      background: var(--navy);
+      color: #ffffff !important;
+      padding: 8px 16px;
+      border-radius: var(--radius-sm);
+      font-weight: 600 !important;
+      transition: background 0.15s ease;
+    }
 
- 	<!-- Footer -->
- 	<footer>
-     	<p>
-         	&copy; 2026 Your Name |
-         	Technical Writer Portfolio
-     	</p>
- 	</footer>
+    .nav-cta:hover {
+      background: var(--navy-hover);
+    }
 
- </body>
- </html>
+    /* Editorial Split Hero */
+    .hero {
+      padding: 72px 0 56px;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, #ffffff 0%, #f9fafb 100%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.95fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-bg);
+      border: 1px solid var(--accent-border);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .hero h1 {
+      font-size: 2.65rem;
+      line-height: 1.15;
+      font-weight: 800;
+      margin-bottom: 18px;
+    }
+
+    .hero-lead {
+      font-size: 1.08rem;
+      color: var(--ink-secondary);
+      margin-bottom: 28px;
+      max-width: 560px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: var(--radius-sm);
+      font-size: 0.94rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--navy);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--navy-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--navy);
+      background: #f8fafc;
+    }
+
+    /* Hero Snapshot Card */
+    .snapshot-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .snapshot-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+      margin-bottom: 16px;
+    }
+
+    .stat-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .stat-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+    }
+
+    .stat-box strong {
+      display: block;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 1.35rem;
+      color: var(--navy);
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+
+    .stat-box span {
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      display: block;
+      line-height: 1.35;
+    }
+
+    .snapshot-note {
+      font-size: 0.86rem;
+      color: var(--ink-secondary);
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Section Styling */
+    section.content-section {
+      padding: 64px 0 0;
+    }
+
+    .section-header {
+      margin-bottom: 28px;
+    }
+
+    .section-kicker {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .section-header h2 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .section-header p {
+      color: var(--ink-muted);
+      max-width: 640px;
+      font-size: 0.98rem;
+    }
+
+    /* Writing Sample Cards */
+    .samples-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .sample-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .sample-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--border-strong);
+    }
+
+    .sample-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--navy);
+      background: #e0e7ff;
+      padding: 4px 9px;
+      border-radius: 6px;
+    }
+
+    .badge.teal {
+      color: var(--accent);
+      background: var(--accent-bg);
+    }
+
+    .read-time {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+    }
+
+    .sample-card h3 {
+      font-size: 1.12rem;
+      line-height: 1.35;
+      margin-bottom: 10px;
+    }
+
+    .sample-card p {
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+      margin-bottom: 16px;
+    }
+
+    .demo-points {
+      list-style: none;
+      margin-bottom: 22px;
+      padding-top: 14px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .demo-points li {
+      font-size: 0.84rem;
+      color: var(--ink-secondary);
+      padding-left: 16px;
+      position: relative;
+      margin-bottom: 5px;
+    }
+
+    .demo-points li::before {
+      content: "→";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .card-action {
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--bg);
+      border: 1px solid var(--border-strong);
+      color: var(--navy);
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .card-action:hover {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #ffffff;
+    }
+
+    /* Experience Highlights */
+    .timeline {
+      display: grid;
+      gap: 16px;
+    }
+
+    .timeline-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px 26px;
+      display: grid;
+      grid-template-columns: 190px 1fr;
+      gap: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .timeline-period {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .timeline-domain {
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+    }
+
+    .timeline-content h3 {
+      font-size: 1.08rem;
+      margin-bottom: 6px;
+    }
+
+    .timeline-content p {
+      font-size: 0.93rem;
+      color: var(--ink-secondary);
+    }
+
+    /* Capabilities Bento */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .bento-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .bento-card h3 {
+      font-size: 1.02rem;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .pill-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill {
+      font-size: 0.84rem;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      background: var(--surface-subtle);
+      padding: 5px 11px;
+      border-radius: 6px;
+    }
+
+    .pill.practice {
+      background: var(--accent-bg);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
+    }
+
+    .practice-legend {
+      margin-top: 12px;
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+
+    /* Contact Banner */
+    .contact-banner {
+      margin: 64px 0 72px;
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 40px 42px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+
+    .contact-banner h2 {
+      color: #ffffff;
+      font-size: 1.65rem;
+      margin-bottom: 6px;
+    }
+
+    .contact-banner p {
+      color: #cbd5e1;
+      max-width: 520px;
+      font-size: 0.98rem;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-white {
+      background: #ffffff;
+      color: var(--navy);
+    }
+
+    .btn-white:hover {
+      background: #f1f5f9;
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.3);
+    }
+
+    .btn-ghost:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 24px 0;
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* Modal Reader */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.65);
+      backdrop-filter: blur(3px);
+      z-index: 300;
+      padding: 24px;
+      overflow-y: auto;
+      align-items: flex-start;
+      justify-content: center;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-dialog {
+      background: var(--surface);
+      max-width: 780px;
+      width: 100%;
+      border-radius: var(--radius-lg);
+      margin: 20px auto;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      animation: fadeUp 0.18s ease-out;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .modal-top {
+      background: var(--navy);
+      color: #ffffff;
+      padding: 20px 26px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .modal-top h3 {
+      color: #ffffff;
+      font-size: 1.12rem;
+      font-weight: 700;
+    }
+
+    .modal-close {
+      background: rgba(255, 255, 255, 0.15);
+      color: #ffffff;
+      border: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      font-size: 1.25rem;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .modal-close:hover {
+      background: rgba(255, 255, 255, 0.28);
+    }
+
+    .modal-content {
+      padding: 28px 32px 34px;
+      color: var(--ink-secondary);
+      font-size: 0.95rem;
+    }
+
+    .modal-content h4 {
+      font-size: 1.05rem;
+      color: var(--navy);
+      margin: 22px 0 8px;
+    }
+
+    .modal-content p {
+      margin-bottom: 12px;
+    }
+
+    .modal-content ul, .modal-content ol {
+      margin: 0 0 16px 22px;
+    }
+
+    .modal-content li {
+      margin-bottom: 6px;
+    }
+
+    .callout {
+      background: var(--accent-bg);
+      border-left: 4px solid var(--accent);
+      padding: 13px 16px;
+      border-radius: 6px;
+      margin: 16px 0;
+      font-size: 0.92rem;
+      color: var(--ink);
+    }
+
+    .callout.warn {
+      background: #fffbeb;
+      border-left-color: #d97706;
+    }
+
+    pre {
+      background: #0f172a;
+      color: #e2e8f0;
+      padding: 16px 18px;
+      border-radius: var(--radius-sm);
+      overflow-x: auto;
+      font-size: 0.86rem;
+      line-height: 1.55;
+      margin: 14px 0;
+    }
+
+    pre code {
+      background: transparent;
+      color: inherit;
+      padding: 0;
+    }
+
+    .modal-content code {
+      background: var(--surface-subtle);
+      color: var(--navy);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.86em;
+    }
+
+    .modal-content table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: 0.9rem;
+    }
+
+    .modal-content th, .modal-content td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .modal-content th {
+      background: var(--surface-subtle);
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 32px; }
+      .samples-grid, .bento-grid { grid-template-columns: 1fr; }
+      .timeline-card { grid-template-columns: 1fr; gap: 8px; }
+    }
+
+    @media (max-width: 640px) {
+      .hero { padding: 48px 0 40px; }
+      .hero h1 { font-size: 2rem; }
+      nav a:not(.nav-cta) { display: none; }
+      .contact-banner { padding: 28px 24px; }
+      .modal-content { padding: 22px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="container nav-bar">
+      <a href="#" class="brand">
+        <span class="brand-mark">AB</span>
+        <span class="brand-name">Aditya Bhide</span>
+      </a>
+      <nav>
+        <a href="#samples">Writing Samples</a>
+        <a href="#experience">Experience</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="status-pill">
+          <span class="status-dot"></span>
+          Senior Technical Writer &bull; Pune, India
+        </span>
+        <h1>Turning complex enterprise software into clear, usable documentation.</h1>
+        <p class="hero-lead">
+          I have over 11 years of experience owning end-to-end documentation for enterprise
+          SaaS and cloud platforms—from user and administration guides to release notes,
+          style governance, and modern Docs-as-Code workflows.
+        </p>
+        <div class="hero-actions">
+          <a href="#samples" class="btn btn-primary">Explore Writing Samples</a>
+          <a href="#experience" class="btn btn-secondary">View Career Highlights</a>
+        </div>
+      </div>
+
+      <aside class="snapshot-card" aria-label="Career Snapshot">
+        <div class="snapshot-label">At a Glance</div>
+        <div class="stat-list">
+          <div class="stat-box">
+            <strong>11+ Years</strong>
+            <span>Enterprise software &amp; B2B SaaS docs</span>
+          </div>
+          <div class="stat-box">
+            <strong>50+ Releases</strong>
+            <span>Major &amp; patch release cycles owned</span>
+          </div>
+          <div class="stat-box">
+            <strong>MWSG</strong>
+            <span>Style governance &amp; editorial QA</span>
+          </div>
+          <div class="stat-box">
+            <strong>Docs-as-Code</strong>
+            <span>Markdown, VS Code &amp; GitHub practice</span>
+          </div>
+        </div>
+        <p class="snapshot-note">
+          Focused on task-oriented information architecture, cross-functional SME collaboration,
+          and AI-assisted editorial quality reviews.
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <!-- Writing Samples -->
+    <section id="samples" class="content-section">
+      <div class="section-header">
+        <div class="section-kicker">Portfolio</div>
+        <h2>Selected Writing Samples</h2>
+        <p>
+          Fictional, non-proprietary samples written to demonstrate information architecture,
+          Microsoft Writing Style Guide adherence, and Docs-as-Code formatting.
+        </p>
+      </div>
+
+      <div class="samples-grid">
+
+        <!-- Sample 1 -->
+        <article class="sample-card">
+          <div>
+            <div class="sample-meta">
+              <span class="badge teal">Task Guide</span>
+              <span class="read-time">2 min read</span>
+            </div>
+            <h3>Account Password Reset &amp; Access Recovery</h3>
+            <p>
+              An end-user procedure built for rapid scanning under stress—pairing clear
+              prerequisites with imperative steps and a structured troubleshooting table.
+            </p>
+            <ul class="demo-points">
+              <li>Active voice &amp; MWSG UI formatting</li>
+              <li>Upfront prerequisites &amp; callouts</li>
+              <li>Cause-and-resolution error matrix</li>
+            </ul>
+          </div>
+          <button class="card-action" onclick="openModal('modal-sample1')">Read Full Sample</button>
+        </article>
+
+        <!-- Sample 2 -->
+        <article class="sample-card">
+          <div>
+            <div class="sample-meta">
+              <span class="badge">Admin &amp; Config</span>
+              <span class="read-time">3 min read</span>
+            </div>
+            <h3>Cloud Data Sync Connector: Setup &amp; Error Reference</h3>
+            <p>
+              An enterprise SaaS administration guide for IT operators covering system
+              prerequisites, JSON configuration, security boundaries, and failure triage.
+            </p>
+            <ul class="demo-points">
+              <li>Security &amp; network prerequisites</li>
+              <li>Parameter table + JSON payload</li>
+              <li>CLI validation &amp; HTTP error triage</li>
+            </ul>
+          </div>
+          <button class="card-action" onclick="openModal('modal-sample2')">Read Full Sample</button>
+        </article>
+
+        <!-- Sample 3 -->
+        <article class="sample-card">
+          <div>
+            <div class="sample-meta">
+              <span class="badge teal">Release Notes</span>
+              <span class="read-time">2 min read</span>
+            </div>
+            <h3>Workspace Platform v4.2 — Release Notes</h3>
+            <p>
+              Customer-facing release documentation structured for both business admins
+              and IT teams, separating new capabilities from upgrade impacts and fixes.
+            </p>
+            <ul class="demo-points">
+              <li>Outcome-focused feature summaries</li>
+              <li>Explicit upgrade &amp; security notes</li>
+              <li>Ticket-mapped resolved issues table</li>
+            </ul>
+          </div>
+          <button class="card-action" onclick="openModal('modal-sample3')">Read Full Sample</button>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Experience Highlights -->
+    <section id="experience" class="content-section">
+      <div class="section-header">
+        <div class="section-kicker">Background</div>
+        <h2>Career Highlights</h2>
+        <p>
+          Over a decade of independent ownership across enterprise software lifecycles,
+          working directly with Product Management, Engineering, QA, and Support teams.
+        </p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-card">
+          <div>
+            <div class="timeline-period">2026 — Present</div>
+            <div class="timeline-domain">Enterprise SaaS &amp; Automation</div>
+          </div>
+          <div class="timeline-content">
+            <h3>Senior Technical Writer</h3>
+            <p>
+              Author feature documentation from Jira specifications and SME walkthroughs;
+              lead end-to-end release sanity checks across platform, system admin,
+              installation, high availability, and disaster recovery guides; and apply
+              AI-assisted editorial workflows aligned with the Microsoft Writing Style Guide.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-card">
+          <div>
+            <div class="timeline-period">2016 — 2026</div>
+            <div class="timeline-domain">Enterprise CLM, Fintech &amp; Multi-Industry</div>
+          </div>
+          <div class="timeline-content">
+            <h3>Senior Technical Writer (TechTalks Communications)</h3>
+            <p>
+              Owned end-to-end documentation for a flagship enterprise Contract Lifecycle
+              Management (Icertis) product for 7 continuous years—delivering user guides,
+              online help, knowledge base articles, and release notes across major and
+              50+ patch releases. Also delivered fintech user guides and multimedia
+              training modules for global automotive and engineering clients.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-card">
+          <div>
+            <div class="timeline-period">2013 — 2016</div>
+            <div class="timeline-domain">Software Products</div>
+          </div>
+          <div class="timeline-content">
+            <h3>Technical Writer (vDriviT Solutions)</h3>
+            <p>
+              Authored software user manuals, context-sensitive help, and release
+              documentation in Agile environments—partnering closely with developers
+              and QA to verify product behavior prior to launch.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities & Tools -->
+    <section id="capabilities" class="content-section">
+      <div class="section-header">
+        <div class="section-kicker">Expertise</div>
+        <h2>Core Capabilities &amp; Toolchain</h2>
+        <p>
+          Combining proven enterprise documentation governance with active, hands-on
+          Docs-as-Code practice.
+        </p>
+      </div>
+
+      <div class="bento-grid">
+        <div class="bento-card">
+          <h3>Deliverables &amp; Architecture</h3>
+          <div class="pill-wrap">
+            <span class="pill">User &amp; Admin Guides</span>
+            <span class="pill">Installation &amp; Upgrade Guides</span>
+            <span class="pill">Release Notes</span>
+            <span class="pill">Online Help &amp; KBs</span>
+            <span class="pill">Information Architecture</span>
+            <span class="pill">Release Quality Audits</span>
+          </div>
+        </div>
+
+        <div class="bento-card">
+          <h3>Standards &amp; Collaboration</h3>
+          <div class="pill-wrap">
+            <span class="pill">Microsoft Writing Style Guide</span>
+            <span class="pill">Agile / Scrum SDLC</span>
+            <span class="pill">SME Walkthroughs</span>
+            <span class="pill">Peer Editing &amp; Reviews</span>
+            <span class="pill">AI-Assisted Editorial QA</span>
+            <span class="pill">UI Text &amp; Error Review</span>
+          </div>
+        </div>
+
+        <div class="bento-card">
+          <h3>Tools &amp; Platforms</h3>
+          <div class="pill-wrap">
+            <span class="pill">Microsoft Word</span>
+            <span class="pill">MediaWiki</span>
+            <span class="pill">WordPress</span>
+            <span class="pill">Jira</span>
+            <span class="pill">HTML / HTML5</span>
+            <span class="pill">Visual Studio Code</span>
+            <span class="pill practice">Markdown *</span>
+            <span class="pill practice">Git &amp; GitHub *</span>
+            <span class="pill practice">GitHub Pages *</span>
+          </div>
+          <p class="practice-legend">* Self-directed Docs-as-Code portfolio practice</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Banner -->
+    <section id="contact" class="contact-banner">
+      <div>
+        <h2>Let's connect</h2>
+        <p>
+          Open to Senior and Principal Technical Writer opportunities in Pune or Remote.
+          Reach out directly via email or LinkedIn.
+        </p>
+      </div>
+      <div class="contact-actions">
+        <!-- REPLACE: Add your real personal email and LinkedIn URL below -->
+        <a href="mailto:YOUR_EMAIL@example.com" class="btn btn-white">Email Me</a>
+        <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn Profile</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; 2026 Aditya Bhide. All rights reserved.</span>
+      <span>Built with HTML, CSS &amp; GitHub Pages</span>
+    </div>
+  </footer>
+
+  <!-- Modal 1: Password Reset Guide -->
+  <div id="modal-sample1" class="modal-backdrop" onclick="closeOnBackdrop(event, 'modal-sample1')">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="m1-title">
+      <div class="modal-top">
+        <h3 id="m1-title">Sample 1: Account Password Reset &amp; Access Recovery</h3>
+        <button class="modal-close" onclick="closeModal('modal-sample1')" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-content">
+        <p>Use this procedure to regain access to your workspace account if you forget your password or your current password expires.</p>
+
+        <div class="callout">
+          <strong>Prerequisite:</strong> Ensure you have access to the corporate email address registered with your account.
+        </div>
+
+        <h4>Reset Your Password</h4>
+        <ol>
+          <li>Open the sign-in page and select <strong>Forgot Password</strong>.</li>
+          <li>Enter your registered work email address and select <strong>Send Reset Link</strong>.</li>
+          <li>Open the verification email and select <strong>Reset Password</strong>.</li>
+          <li>Enter a new password that meets your organization's complexity rules, confirm it, and select <strong>Save</strong>.</li>
+          <li>Return to the sign-in page and sign in with your new password.</li>
+        </ol>
+
+        <h4>Troubleshooting</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Issue</th>
+              <th>Likely Cause</th>
+              <th>Resolution</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Reset email not received</td>
+              <td>Message filtered or delayed by your mail gateway</td>
+              <td>Check your <strong>Spam</strong> or <strong>Junk</strong> folder, wait 5 minutes, and request a new link if needed.</td>
+            </tr>
+            <tr>
+              <td>Reset link expired</td>
+              <td>Security links expire automatically after 15 minutes</td>
+              <td>Return to the <strong>Forgot Password</strong> page and generate a fresh reset link.</td>
+            </tr>
+            <tr>
+              <td>Account locked message</td>
+              <td>Five or more consecutive failed sign-in attempts</td>
+              <td>Wait 30 minutes for automatic unlock, or contact your IT Helpdesk administrator.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2: Cloud Data Sync Connector -->
+  <div id="modal-sample2" class="modal-backdrop" onclick="closeOnBackdrop(event, 'modal-sample2')">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="m2-title">
+      <div class="modal-top">
+        <h3 id="m2-title">Sample 2: Cloud Data Sync Connector — Setup &amp; Error Reference</h3>
+        <button class="modal-close" onclick="closeModal('modal-sample2')" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-content">
+        <p>The Cloud Data Sync Connector schedules encrypted, incremental data transfers from an on-premises PostgreSQL instance to your cloud analytics workspace.</p>
+
+        <h4>Prerequisites</h4>
+        <ul>
+          <li><strong>Role:</strong> System Administrator access in the Cloud Admin Portal.</li>
+          <li><strong>Runtime:</strong> Java 17 or later installed on the connector host server.</li>
+          <li><strong>Network:</strong> Outbound HTTPS (port <code>443</code>) and internal PostgreSQL access (port <code>5432</code>).</li>
+        </ul>
+
+        <div class="callout warn">
+          <strong>Security Notice:</strong> Never paste plain-text API tokens into shared logs or support tickets. Store <code>apiToken</code> using an environment variable reference.
+        </div>
+
+        <h4>Configuration Parameters</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Parameter</th>
+              <th>Required</th>
+              <th>Type</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>sourceHost</code></td>
+              <td>Yes</td>
+              <td>String</td>
+              <td>Hostname or IP address of the source PostgreSQL database server.</td>
+            </tr>
+            <tr>
+              <td><code>sourcePort</code></td>
+              <td>No</td>
+              <td>Integer</td>
+              <td>PostgreSQL listener port. Defaults to <code>5432</code>.</td>
+            </tr>
+            <tr>
+              <td><code>syncIntervalMins</code></td>
+              <td>Yes</td>
+              <td>Integer</td>
+              <td>Frequency of incremental sync runs in minutes (minimum <code>15</code>).</td>
+            </tr>
+            <tr>
+              <td><code>apiToken</code></td>
+              <td>Yes</td>
+              <td>String</td>
+              <td>Workspace bearer token generated under <strong>Admin &gt; API Keys</strong>.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h4>Example Configuration (<code>connector-config.json</code>)</h4>
+        <pre><code>{
+  "sourceHost": "db-prod.internal.example.com",
+  "sourcePort": 5432,
+  "syncIntervalMins": 30,
+  "apiToken": "${WORKSPACE_API_TOKEN}"
+}</code></pre>
+
+        <h4>Validate and Start</h4>
+        <ol>
+          <li>Open a terminal in the connector installation directory and validate the configuration:<br>
+            <code>./sync-connector validate --config ./connector-config.json</code>
+          </li>
+          <li>Start the scheduled sync service:<br>
+            <code>./sync-connector start --mode scheduled</code>
+          </li>
+          <li>Verify a <code>200 OK</code> status appears in the <strong>Sync History</strong> dashboard.</li>
+        </ol>
+
+        <h4>Common Errors</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Error / Symptom</th>
+              <th>Likely Cause</th>
+              <th>Resolution</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>401 Unauthorized</code></td>
+              <td>Expired or missing bearer token</td>
+              <td>Regenerate <code>apiToken</code> under <strong>Admin &gt; API Keys</strong>, update your environment variable, and restart the service.</td>
+            </tr>
+            <tr>
+              <td>Timeout on port <code>5432</code></td>
+              <td>Firewall blocking database traffic</td>
+              <td>Confirm inbound firewall rules on the PostgreSQL host allow traffic from the connector server IP.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 3: Release Notes -->
+  <div id="modal-sample3" class="modal-backdrop" onclick="closeOnBackdrop(event, 'modal-sample3')">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="m3-title">
+      <div class="modal-top">
+        <h3 id="m3-title">Sample 3: Workspace Platform v4.2 — Release Notes</h3>
+        <button class="modal-close" onclick="closeModal('modal-sample3')" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-content">
+        <p><strong>Release Date:</strong> November 2026 &nbsp;&bull;&nbsp; <strong>Applies To:</strong> Cloud &amp; Self-Hosted Editions</p>
+        <p>Workspace Platform v4.2 introduces role-based approval routing, faster bulk audit exports, and tighter session security controls for enterprise administrators.</p>
+
+        <h4>New Features</h4>
+        <ul>
+          <li><strong>Multi-Stage Approval Routing:</strong> Administrators can now define sequential approval chains by department and dollar threshold under <strong>Settings &gt; Workflows</strong>, reducing manual handoffs during high-volume cycles.</li>
+          <li><strong>Scheduled Audit Log Exports:</strong> Compliance teams can schedule weekly CSV or JSON exports of user sign-in and permission changes directly to encrypted cloud storage.</li>
+        </ul>
+
+        <div class="callout warn">
+          <strong>Upgrade Impact (Self-Hosted Only):</strong> Before upgrading to v4.2, verify that your application server runs <strong>Java 17</strong> or later. Legacy TLS 1.1 connections are no longer supported.
+        </div>
+
+        <h4>Resolved Issues</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Issue ID</th>
+              <th>Component</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>WP-2148</code></td>
+              <td>Search &amp; Filters</td>
+              <td>Fixed an issue where date-range filters reset after exporting more than 500 records.</td>
+            </tr>
+            <tr>
+              <td><code>WP-2193</code></td>
+              <td>Role Permissions</td>
+              <td>Resolved a permissions check that prevented Read-Only Auditors from downloading signed PDF summaries.</td>
+            </tr>
+            <tr>
+              <td><code>WP-2209</code></td>
+              <td>Notifications</td>
+              <td>Fixed duplicate email alerts sent when two reviewers approved the same request simultaneously.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function openModal(id) {
+      document.getElementById(id).classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    function closeOnBackdrop(event, id) {
+      if (event.target.id === id) {
+        closeModal(id);
+      }
+    }
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') {
+        document.querySelectorAll('.modal-backdrop.open').forEach(function (el) {
+          el.classList.remove('open');
+        });
+        document.body.style.overflow = '';
+      }
+    });
+  </script>
+
+</body>
+</html>
+Displaying index-v2.html.
